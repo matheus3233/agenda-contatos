@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Agenda de Contatos</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Agenda de Contatos</h1>
+        </header>
+
+        <form id="form-contato">
+            <input 
+                type="text" 
+                id="nome-contato" 
+                placeholder="Nome do contato"
+                required
+            >
+
+            <input 
+                type="tel" 
+                id="telefone-contato" 
+                placeholder="Telefone"
+                required
+                inputmode="numeric"
+                pattern="[0-9]{8,12}"
+            >
+
+            <button type="submit">Cadastrar</button>
+        </form>
+
+        <table cellspacing="0">
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Telefone</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <!-- contatos entram aqui -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
